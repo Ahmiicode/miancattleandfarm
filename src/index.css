@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+:root {
+  --color-gold: #fec321;
+  --color-gold-hover: #d7a92b;
+  --color-gold-light: #fecf4d;
+  --color-dark: #231f20;
+  --color-darker: #181516;
+  --color-cream: #fff3d3;
+  --color-cream-border: #e8dab5;
+  --color-body: #727272;
+  --color-muted: #8a8a8a;
+  --color-surface: #f6f6f6;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 86px;
+}
+
+body {
+  font-family: "Average", Georgia, serif;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-body);
+  background-color: #ffffff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-display {
+  font-family: "Libre Baskerville", Georgia, serif;
+}
+
+.font-oswald {
+  font-family: "Oswald", sans-serif;
+}
+
+.font-average {
+  font-family: "Average", Georgia, serif;
+}
+
+.content-wrap {
+  width: 100%;
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Section Title Ornament matching AncoraThemes Dairy Farm */
+.section-title-ornament {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.section-title-ornament.align-left {
+  justify-content: flex-start;
+}
+
+.section-title-ornament .ornament-line {
+  width: 60px;
+  height: 1px;
+  display: block;
+}
+
+/* Primary Buttons matching .sc_button */
+.df-btn {
+  font-family: "Oswald", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 400;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.df-btn-filled {
+  background-color: #fec321;
+  border: 2px solid #fec321;
+  color: #231f20;
+  padding: 13px 28px;
+}
+
+.df-btn-filled:hover {
+  background-color: #d7a92b;
+  border-color: #d7a92b;
+  color: #231f20;
+}
+
+.df-btn-filled-lg {
+  background-color: #fec321;
+  border: 2px solid #fec321;
+  color: #231f20;
+  padding: 16px 38px;
+  font-size: 13px;
+}
+
+.df-btn-filled-lg:hover {
+  background-color: #d7a92b;
+  border-color: #d7a92b;
+}
+
+.df-btn-border-white {
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 12px 30px;
+}
+
+.df-btn-border-white:hover {
+  background-color: #fec321;
+  border-color: #fec321;
+  color: #231f20;
+}
+
+.df-btn-border-gold {
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 15px 38px;
+  font-size: 13px;
+}
+
+.df-btn-border-gold:hover {
+  background-color: transparent;
+  border-color: #fec321;
+  color: #fec321;
+}
+
+/* Intro shimmer hover matching .sc_intro */
+.sc-intro-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.sc-intro-card::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: -10%;
+  width: 120%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.16);
+  content: "";
+  transition: transform 0.75s ease, opacity 0.5s ease;
+  transform: scale3d(1.9, 1.4, 1) rotate3d(0, 0, 1, 135deg) translate3d(0, 100%, 0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sc-intro-card:hover::before {
+  transform: scale3d(1.9, 1.4, 1) rotate3d(0, 0, 1, 135deg) translate3d(0, -130%, 0);
+  opacity: 1;
+}
+
+/* Image hover zoom + gold wash matching .hover_icon_link */
+.df-thumb-zoom {
+  position: relative;
+  overflow: hidden;
+}
+
+.df-thumb-zoom img {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.df-thumb-zoom:hover img {
+  transform: scale(1.06);
+}
+
+.df-thumb-zoom::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(35, 31, 32, 0);
+  transition: background-color 0.3s ease;
+  pointer-events: none;
+}
+
+.df-thumb-zoom:hover::after {
+  background-color: rgba(35, 31, 32, 0.18);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

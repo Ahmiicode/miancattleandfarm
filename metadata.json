@@ -1,0 +1,6 @@
+{
+  "name": "Dairy Farm",
+  "description": "Fresh, local, organic dairy farm products — milk, cheese, butter, cream, farmstead story, recipes, and shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
