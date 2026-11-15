@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { motion } from 'motion/react';
 import { SECTION_ASSETS } from '@/src/data/farmData';
@@ -14,11 +15,12 @@ export const FreshSection: React.FC<FreshSectionProps> = ({ onNavigate }) => {
       className="relative w-full bg-[#231f20] bg-cover bg-center overflow-hidden"
       style={{ backgroundImage: `url(${SECTION_ASSETS.freshBg})` }}
     >
-      {/* Subtle scrim for crisp white text legibility */}
-      <div className="absolute inset-0 bg-black/35 pointer-events-none" />
+      {/* Background Overlay */}
+      <div className="absolute inset-0 bg-black/45 pointer-events-none" />
 
       <div className="content-wrap relative z-10 py-16 sm:py-20 lg:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-12 lg:gap-12">
+
           {/* Left Column */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -60,20 +62,39 @@ export const FreshSection: React.FC<FreshSectionProps> = ({ onNavigate }) => {
             </a>
           </motion.div>
 
-          {/* Right Column */}
+          {/* Right Column - Circular Image */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, x: 30, scale: 0.95 }}
+            whileInView={{ opacity: 1, x: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.65 }}
+            transition={{ duration: 0.75 }}
             className="lg:col-span-6 flex justify-center lg:justify-end"
           >
-            <img
-              src={SECTION_ASSETS.girl}
-              alt="Fresh farm dairy family portrait"
-              className="w-[290px] sm:w-[360px] lg:w-[391px] h-auto object-contain"
-            />
+            <div className="relative flex items-center justify-center w-[290px] h-[290px] sm:w-[360px] sm:h-[360px] lg:w-[410px] lg:h-[410px]">
+
+              {/* Decorative Background Circle */}
+              <div className="absolute inset-0 rounded-full bg-[#fec321]/10 scale-100" />
+
+              {/* Outer Gold Ring */}
+              <div className="absolute inset-[5px] rounded-full border border-[#fec321]/50" />
+
+              {/* Inner Image Frame */}
+              <div className="relative w-[88%] h-[88%] rounded-full overflow-hidden border-[5px] border-[#fec321] shadow-[0_0_45px_rgba(254,195,33,0.22)]">
+                <img
+                  src={SECTION_ASSETS.girl}
+                  alt="Child enjoying fresh farm life"
+                  className="w-full h-full object-cover object-center"
+                />
+              </div>
+
+              {/* Decorative Gold Dot */}
+              <div className="absolute top-[12%] right-[9%] w-4 h-4 rounded-full bg-[#fec321] shadow-[0_0_15px_rgba(254,195,33,0.7)]" />
+
+              <div className="absolute bottom-[12%] left-[8%] w-3 h-3 rounded-full bg-[#fec321]/70" />
+
+            </div>
           </motion.div>
+
         </div>
       </div>
     </section>

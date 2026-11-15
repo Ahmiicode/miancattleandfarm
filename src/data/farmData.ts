@@ -69,7 +69,7 @@ export const WELCOME_FEATURES: WelcomeFeature[] = [
     title: 'Our Dairy Farm',
     description:
       'Spanning lush green pastures tended for generations, our family dairy combines time-honored stewardship with gentle morning milking.',
-    image: '/images/service3-370x300.jpg',
+    image: '/images/service3-370x300.jpeg',
     buttonLabel: 'discover history',
     targetSection: '#about',
   },
@@ -382,7 +382,7 @@ export const SECTION_ASSETS = {
   yellowBg: '/images/yellow_bg.jpg',
   bigCow: '/images/logo.png',
   freshBg: '/images/bg_fresh.jpg',
-  girl: '/images/girl.png',
+  girl: '/images/girl.jpeg',
   cowLittle: '/images/cow_little.jpg',
   intro1: '/images/intro1.jpg',
   intro2: '/images/intro2.jpg',
