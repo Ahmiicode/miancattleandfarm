@@ -94,10 +94,10 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onNavigate }) => {
                     transition={{ duration: 0.65, delay: 0.45, ease: 'easeOut' }}
                   >
                     <a
-                      href={slide.targetSection}
+                      href="#products"
                       onClick={(e) => {
                         e.preventDefault();
-                        onNavigate(slide.targetSection);
+                        onNavigate('#products');
                       }}
                       className="font-oswald uppercase text-[13px] tracking-[0.14em] inline-block px-9 py-4 bg-[#fec321] text-[#231f20] border-2 border-[#fec321] hover:bg-transparent hover:text-white hover:border-white transition-all duration-250 cursor-pointer"
                     >

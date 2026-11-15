@@ -16,7 +16,7 @@ import teamTylerImg from '@/src/assets/images/team_tyler_holland_1794651553889.j
 import blogDeliciousImg from '@/src/assets/images/blog_it_was_delicious_1794651554900.jpg';
 import blogButterImg from '@/src/assets/images/blog_butter_of_a_dream_1794651556574.jpg';
 
-export const FARM_ADDRESS = 'CHAK NO 140 GOJRA ROAD NEW SAMUNDRI';
+export const FARM_ADDRESS = 'CHAK NO 140 GB GOJRA ROAD NEW SAMUNDRI';
 
 export interface HeroSlide {
   id: string;
@@ -89,7 +89,7 @@ export const WELCOME_FEATURES: WelcomeFeature[] = [
       'From aged farmhouse cheeses to cultured butter and velvety sour cream, every batch is crafted pure without artificial additives.',
     image: '/images/service1-370x300.jpg',
     buttonLabel: 'shop now',
-    targetSection: '#shop',
+    targetSection: '#products',
   },
 ];
 
@@ -287,7 +287,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'Faisal Naeem',
     name: 'Faisal Naeem',
-    role: 'Nutr',
+    role: 'Nutritionist',
     image: teamTylerImg,
     socials: ['twitter', 'facebook', 'linkedin'],
   },
@@ -377,10 +377,10 @@ export const FEATURED_RECIPE = {
 
 export const SECTION_ASSETS = {
   teamBg: teamSectionBgImg,
-  logo: '/images/logo.jpg',
-  footerLogo: '/images/footer-logo.png',
+  logo: '/images/logo.png',
+  footerLogo: '/images/logo.png',
   yellowBg: '/images/yellow_bg.jpg',
-  bigCow: '/images/big-cow.jpg',
+  bigCow: '/images/logo.png',
   freshBg: '/images/bg_fresh.jpg',
   girl: '/images/girl.png',
   cowLittle: '/images/cow_little.jpg',

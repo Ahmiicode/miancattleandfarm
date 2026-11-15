@@ -85,20 +85,20 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
           {/* Bottom 4-Column Information Row */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-center pt-9 pb-3">
-            {/* Col 1: Footer Logo */}
+            {/* Col 1: MDCF Footer Logo */}
             <div>
               <a
                 href="#hero"
                 onClick={(e) => handleLinkClick(e, '#hero')}
-                className="inline-block"
+                className="inline-block group"
                 aria-label="Back to top"
               >
                 <img
                   src={SECTION_ASSETS.footerLogo}
-                  alt="Dairy Farm emblem"
+                  alt="MDCF Dairy & Cattle Farm Logo"
                   width={74}
                   height={74}
-                  className="w-[74px] h-[74px] object-contain"
+                  className="w-[74px] h-[74px] object-cover rounded-full border-2 border-[#fec321]/40 group-hover:border-[#fec321] transition-all shadow-md"
                 />
               </a>
             </div>
@@ -155,7 +155,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
       <div className="w-full bg-[#181516] text-[#727272] py-7">
         <div className="content-wrap max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px]">
           <p className="text-center sm:text-left">
-            &copy; {new Date().getFullYear()} Dairy Farm. All Rights Reserved.
+            &copy; {new Date().getFullYear()} MDCF Dairy & Cattle Farm. All Rights Reserved.
           </p>
 
           <ul className="flex items-center gap-6">
