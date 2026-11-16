@@ -7,6 +7,11 @@ import g3 from "../assets/images/g3.jpeg";
 import g4 from "../assets/images/g4.jpeg";
 import g5 from "../assets/images/g5.jpeg";
 import g6 from "../assets/images/g6.jpeg";
+import g7 from "../assets/images/g7.jpeg";
+import g8 from "../assets/images/g8.jpeg";
+import g9 from "../assets/images/g9.jpeg";
+import g10 from "../assets/images/g10.jpeg";
+
 
 const images = [
   { src: g1, alt: "Our dairy farm" },
@@ -15,6 +20,11 @@ const images = [
   { src: g4, alt: "Dairy farm life" },
   { src: g5, alt: "Fresh dairy products" },
   { src: g6, alt: "Our farm environment" },
+  { src: g7, alt: "Our dairy farm activities" },
+  { src: g8, alt: "Farm cattle and livestock" },
+  { src: g9, alt: "Dairy farm production" },
+  { src: g10, alt: "Life at our dairy farm" },
+ 
 ];
 
 const Gallery: React.FC = () => {

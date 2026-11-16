@@ -58,7 +58,7 @@ const FOOTER_COLUMNS = [
 ];
 
 const GOOGLE_MAPS_URL =
-  'https://www.google.com/maps/search/?api=1&query=CHAK+NO+140+GOJRA+ROAD+NEW+SAMUNDRI+Pakistan';
+  "https://www.google.com/maps/search/?api=1&query=Mian+Dairy+%26+Cattle+Farm%2C+Samundri%2C+Pakistan";
 
 const TERMS_CONTENT = [
   {

@@ -4,10 +4,10 @@ import { motion } from 'motion/react';
 import { MapPin, Navigation, Map } from 'lucide-react';
 
 const MAP_URL =
-  'https://maps.google.com/maps?q=CHAK%20NO%20140%20GOJRA%20ROAD%20NEW%20SAMUNDRI%20Pakistan&t=&z=14&ie=UTF8&iwloc=&output=embed';
+  'https://maps.google.com/maps?q=Mian+Dairy+%26+Cattle+Farm%2C+Samundri%2C+Pakistan&t=&z=14&ie=UTF8&iwloc=&output=embed';
 
 const DIRECTIONS_URL =
-  'https://www.google.com/maps/dir/?api=1&destination=CHAK+NO+140+GOJRA+ROAD+NEW+SAMUNDRI+Pakistan';
+  'https://www.google.com/maps/dir/?api=1&destination=Mian+Dairy+%26+Cattle+Farm%2C+Samundri%2C+Pakistan';
 
 export const LocationSection: React.FC = () => {
   return (
