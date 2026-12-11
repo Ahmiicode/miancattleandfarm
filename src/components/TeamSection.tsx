@@ -52,12 +52,12 @@ export const TeamSection: React.FC = () => {
 
                   {/* Name */}
                   <h4 className="font-serif-display font-bold text-[21px] text-white mb-1.5">
-                    {member.name}
+                    
                   </h4>
 
                   {/* Role */}
                   <p className="text-[#fec321] font-oswald uppercase tracking-wider text-[15px]">
-                    {member.role}
+                    
                   </p>
                 </motion.div>
               );
