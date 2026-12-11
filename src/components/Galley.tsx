@@ -10,6 +10,8 @@ import g6 from "../assets/images/g6.jpeg";
 import g7 from "../assets/images/g7.jpeg";
 import g8 from "../assets/images/g8.jpeg";
 import g9 from "../assets/images/g9.jpeg";
+
+import g11 from "../assets/images/g11.jpeg";
 import g10 from "../assets/images/g10.jpeg";
 
 
@@ -24,6 +26,7 @@ const images = [
   { src: g8, alt: "Farm cattle and livestock" },
   { src: g9, alt: "Dairy farm production" },
   { src: g10, alt: "Life at our dairy farm" },
+   { src: g11, alt: "Life at our dairy farm" },
  
 ];
 
