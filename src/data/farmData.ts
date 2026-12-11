@@ -13,6 +13,8 @@ import teamBobbyImg from '@/src/assets/images/team_bobby_young_1794651552956.jpe
 import teamJoseImg from '@/src/assets/images/team_jose_morrison_1794651553959.jpeg';
 import teamLauraImg from '@/src/assets/images/team_laura_smith_1794651554447.jpeg';
 import teamTylerImg from '@/src/assets/images/team_tyler_holland_1794651553889.jpeg';
+import teamTylerrImg from '@/src/assets/images/team_tyler_holland_179465155388.jpeg';
+import teamTylerrrImg from '@/src/assets/images/team_tyler_holland_17946515538.jpeg';
 import blogDeliciousImg from '@/src/assets/images/blog_it_was_delicious_1794651554900.jpg';
 import blogButterImg from '@/src/assets/images/blog_butter_of_a_dream_1794651556574.jpg';
 
@@ -289,6 +291,20 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Nutritionist',
     role: '',
     image: teamTylerImg,
+    socials: ['twitter', 'facebook', 'linkedin'],
+  },
+   {
+    id: '',
+    name: 'Nutritionist',
+    role: '',
+    image: teamTylerrrImg,
+    socials: ['twitter', 'facebook', 'linkedin'],
+  },
+   {
+    id: '',
+    name: 'Nutritionist',
+    role: '',
+    image: teamTylerrImg,
     socials: ['twitter', 'facebook', 'linkedin'],
   },
 ];

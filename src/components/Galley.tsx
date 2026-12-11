@@ -10,9 +10,21 @@ import g6 from "../assets/images/g6.jpeg";
 import g7 from "../assets/images/g7.jpeg";
 import g8 from "../assets/images/g8.jpeg";
 import g9 from "../assets/images/g9.jpeg";
-
-import g11 from "../assets/images/g11.jpeg";
 import g10 from "../assets/images/g10.jpeg";
+import g11 from "../assets/images/g11.jpeg";
+import g12 from "../assets/images/g12.jpeg";
+import g13 from "../assets/images/g13.jpeg";
+import g14 from "../assets/images/g14.jpeg";
+import g15 from "../assets/images/g15.jpeg";
+import g16 from "../assets/images/g16.jpeg";
+import g17 from "../assets/images/g17.jpeg";
+import g18 from "../assets/images/g18.jpeg";
+import g19 from "../assets/images/g19.jpeg";
+import g20 from "../assets/images/g20.jpeg";
+import g21 from "../assets/images/g21.jpeg";
+import g22 from "../assets/images/g22.jpeg";
+import g23 from "../assets/images/g23.jpeg";
+import g24 from "../assets/images/g24.jpeg";
 
 
 const images = [
@@ -26,8 +38,20 @@ const images = [
   { src: g8, alt: "Farm cattle and livestock" },
   { src: g9, alt: "Dairy farm production" },
   { src: g10, alt: "Life at our dairy farm" },
-   { src: g11, alt: "Life at our dairy farm" },
- 
+  { src: g11, alt: "Life at our dairy farm" },
+  { src: g12, alt: "Our dairy farm" },
+  { src: g13, alt: "Fresh milk production" },
+  { src: g14, alt: "Farm cattle" },
+  { src: g15, alt: "Dairy farm life" },
+  { src: g16, alt: "Fresh dairy products" },
+  { src: g17, alt: "Our farm environment" },
+  { src: g18, alt: "Our dairy farm activities" },
+  { src: g19, alt: "Farm cattle and livestock" },
+  { src: g20, alt: "Dairy farm production" },
+  { src: g21, alt: "Life at our dairy farm" },
+  { src: g22, alt: "Our dairy farm" },
+  { src: g23, alt: "Fresh milk production" },
+  { src: g24, alt: "Farm cattle" },
 ];
 
 const Gallery: React.FC = () => {

@@ -215,7 +215,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                     <span className="block text-[#888888] text-[11px] mb-1">
                       Phone Number
                     </span>
-                    <span className="font-medium">+923150461419</span>
+                    <span className="font-medium">+923150461419 
+                      For online Customer service</span>
                   </div>
                 </a>
 
@@ -416,7 +417,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   <br />
                   Email: info@miandairycattlefarm.com
                   <br />
-                  Phone: +923150461419
+                  Phone: +923150461419 For online Customer service
                 </p>
               </div>
 
