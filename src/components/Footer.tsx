@@ -278,9 +278,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
     <div className="flex flex-col items-center md:items-start gap-2">
       <p className="text-center md:text-left">
-        &copy; {new Date().getFullYear()} MDCF Dairy & Cattle Farm.
-        All Rights Reserved.
-      </p>
+  &copy; 2012 MDCF Dairy & Cattle Farm.
+  All Rights Reserved.
+</p>
 
       <p className="text-center md:text-left">
         Designed & Developed by{' '}
